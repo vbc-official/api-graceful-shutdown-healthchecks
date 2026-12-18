@@ -1,0 +1,17 @@
+{
+  "name": "api-graceful-shutdown-healthchecks",
+  "displayName": "Graceful Shutdown, Connection Draining, and Liveness/Readiness Probes (Graceful Shutdown, Connection Draining và Liveness/Readiness Probes)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-graceful-shutdown-healthchecks",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Graceful Shutdown, Connection Draining, and Liveness/Readiness Probes | Graceful Shutdown, Connection Draining và Liveness/Readiness Probes - Triển khai vòng đời deploy không downtime",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-graceful-shutdown-healthchecks (Graceful Shutdown, Connection Draining và Liveness/Readiness Probes) to my current task",
+    "Validate inputs and checklist for api-graceful-shutdown-healthchecks"
+  ]
+}
